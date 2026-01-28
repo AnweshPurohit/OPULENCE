@@ -1,0 +1,94 @@
+/* Global Styles and Animations */
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Custom Scrollbar and Glow effects */
+.text-glow {
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Liquid Background Animations */
+@keyframes liquid-drift {
+    0% {
+        transform: translate(0, 0) rotate(0deg) scale(1);
+    }
+
+    33% {
+        transform: translate(10%, -10%) rotate(120deg) scale(1.2);
+    }
+
+    66% {
+        transform: translate(-10%, 15%) rotate(240deg) scale(0.8);
+    }
+
+    100% {
+        transform: translate(0, 0) rotate(360deg) scale(1);
+    }
+}
+
+@keyframes liquid-morph {
+    0% {
+        border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    }
+
+    50% {
+        border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+    }
+
+    100% {
+        border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    }
+}
+
+.animate-liquid {
+    animation: liquid-drift 25s infinite linear;
+}
+
+.animate-morph {
+    animation: liquid-morph 15s infinite ease-in-out;
+}
+
+.gooey-filter {
+    filter: url('#goo');
+}
